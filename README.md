@@ -1,2 +1,2 @@
 # Network-Engineer-Projects-Labs
-This repository serves as a technical portfolio documenting practical implementations of the Networking Journey. The labs focus on the real-world experience.
+Practical network engineering labs and projects demonstrating CCNA-level networking concepts, including VLANs, inter-VLAN routing, OSPF, BGP, TCP/IP, DNS, DHCP, subnetting, NAT, and network troubleshooting. Featuring Cisco configurations, Packet Tracer/GNS3 simulations, Wireshark packet analysis, and enterprise network design.
